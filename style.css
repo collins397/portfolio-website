@@ -1,0 +1,35 @@
+body{font-family: 'Times New Roman', Times, serif;
+background-color: burlywood;
+text-align:center ;}
+
+/*navbar*/
+nav{background-color: black;
+color: white;
+padding: 15px;}
+
+nav h1{margin:0}
+
+nav a {color: white;
+margin:10px
+text-decoration:none
+font-weight:bold}
+
+/*hero section*/
+section{padding: 20px;}
+
+/*headings*/
+h2{margin-top: 20px;}
+
+/*images*/
+img{width: 220px;
+height: auto;
+boarder-radius:10px}
+
+/*footer*/
+footer{background-color: brown;
+color: white;
+padding:10px
+margin: top 20px;}
+
+
+
